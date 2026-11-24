@@ -1,5 +1,22 @@
 export const recentVideos = [
   {
+    "id": "fresh-Dq5-MelCkcA",
+    "title": "Secrets of Elite Executive Performance",
+    "deck": "A new public video from Ethan Evans.",
+    "topic": "career-growth",
+    "topicLabel": "Career Growth & Promotion",
+    "tags": [],
+    "format": "Lesson",
+    "sourceLabel": "Auto-discovered",
+    "sourceNote": "Auto-discovered from Ethan’s public YouTube channel with YouTube Data API; review before publishing.",
+    "sourceUrl": "https://www.youtube.com/channel/UC-BAdkBGjOIlccGLZ3jbLiA",
+    "watchUrl": "https://www.youtube.com/watch?v=Dq5-MelCkcA",
+    "duration": "Watch on YouTube",
+    "accent": "violet",
+    "description": "Enroll now to break into senior leadership roles (applicable to ICs and people managers) - https://maven.com/ethan-evans/break-through-to-executive\n\nLimited to 60 seats. \n\nEthan's LinkedIn: https://www.linkedin.com/in/ethanevansvp/\nJason's LinkedIn: https://www.linkedin.com/in/jasonyoong/\n\nSubscribe to our Level Up Newsletter for weekly advice on how to make career breakthroughs - https://levelupwithethanevans.substack.com/",
+    "published": "2026-11-20T13:30:31.000Z"
+  },
+  {
     "id": "fresh-mUFmR4UNuNU",
     "title": "“Prompting” Isn’t Leading: The Executive Skills AI Can’t Fake",
     "deck": "A new public video from Ethan Evans.",
