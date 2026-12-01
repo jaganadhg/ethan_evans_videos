@@ -13,7 +13,7 @@ export const recentVideos = [
     "watchUrl": "https://www.youtube.com/watch?v=Dq5-MelCkcA",
     "duration": "Watch on YouTube",
     "accent": "violet",
-    "description": "Enroll now to break into senior leadership roles (applicable to ICs and people managers) - https://maven.com/ethan-evans/break-through-to-executive\n\nLimited to 60 seats. \n\nEthan's LinkedIn: https://www.linkedin.com/in/ethanevansvp/\nJason's LinkedIn: https://www.linkedin.com/in/jasonyoong/\n\nSubscribe to our Level Up Newsletter for weekly advice on how to make career breakthroughs - https://levelupwithethanevans.substack.com/",
+    "description": "Cohort based course to break into senior leadership roles - https://maven.com/ethan-evans/break-through-to-executive\n\nCareer Growth & Promotion Accelerator Mastermind for mid-level professionals who want to break into senior leadership roles, apply here - https://level-up-career-growth-promotion.mn.co/landing/\n\nElite Executive Performance & Progression Mastermind for executives to want to elevate their performance, apply here - https://level-network.mn.co/landing/\n\nEthan's LinkedIn: https://www.linkedin.com/in/ethanevansvp/\nJason's LinkedIn: https://www.linkedin.com/in/jasonyoong/\n\nSubscribe to our Level Up Newsletter for weekly advice on how to make career breakthroughs - https://levelupwithethanevans.substack.com/",
     "published": "2026-11-20T13:30:31.000Z"
   },
   {
@@ -71,7 +71,7 @@ export const recentVideos = [
     "watchUrl": "https://www.youtube.com/watch?v=qt_b7Xlv8bg",
     "duration": "Watch on YouTube",
     "accent": "orange",
-    "description": "Enroll now to break into senior leadership roles (applicable to ICs and people managers): https://maven.com/ethan-evans/break-through-to-executive\n\nLimited to 60 seats. \n\nEthan's LinkedIn: https://www.linkedin.com/in/ethanevansvp/\nJason's LinkedIn: https://www.linkedin.com/in/jasonyoong/\n\nLevel Up Newsletter: https://levelupwithethanevans.substack.com/",
+    "description": "Cohort based course to break into senior leadership roles - https://maven.com/ethan-evans/break-through-to-executive\n\nCareer Growth & Promotion Accelerator Mastermind for mid-level professionals who want to break into senior leadership roles, apply here - https://level-up-career-growth-promotion.mn.co/landing/\n\nElite Executive Performance & Progression Mastermind for executives to want to elevate their performance, apply here - https://level-network.mn.co/landing/\n\nEthan's LinkedIn: https://www.linkedin.com/in/ethanevansvp/\nJason's LinkedIn: https://www.linkedin.com/in/jasonyoong/\n\nSubscribe to our Level Up Newsletter for weekly advice on how to make career breakthroughs - https://levelupwithethanevans.substack.com/",
     "published": "2026-09-28T13:00:25.000Z"
   },
   {
